@@ -1,4 +1,4 @@
-name: Palomar mechanical preflight
+name: Palomar mechanical preflight for the free cover
 on:
   workflow_dispatch:
     inputs:
